@@ -74,6 +74,12 @@ activities = {
         "schedule": "Mondays, 3:30 PM - 5:00 PM",
         "max_participants": 14,
         "participants": []
+    },
+    "Occult research": {
+        "description": "researches the Occult",
+        "schedule": "Sundays, 3:30 PM - 5:00 PM",
+        "max_participants": 14,
+        "participants": []
     }
 }
 
